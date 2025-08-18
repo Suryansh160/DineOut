@@ -19,7 +19,7 @@ class _HomePageState extends State<HomePage> {
     const HomeContent(),
     const friendsPage(),
     // const FriendsPage(),
-    const Center(child: Text('Discover Page', style: TextStyle(fontSize: 18))),
+    const Center(child: Text('Chats Page', style: TextStyle(fontSize: 18))),
     ProfilePage(),
   ];
 
@@ -49,8 +49,8 @@ class _HomePageState extends State<HomePage> {
           tabs: const [
             // GButton(icon: Icons.home, text: 'Home'),
             GButton(icon: Icons.restaurant, text: 'Restaurants'),
-            GButton(icon: Icons.people, text: 'Friends'),
-            GButton(icon: Icons.favorite_outline, text: 'Discover'),
+            GButton(icon: Icons.people, text: 'Swipes'),
+            GButton(icon: Icons.chat_bubble_sharp, text: 'Chats'),
             GButton(icon: Icons.person, text: 'Profile'),
           ],
           selectedIndex: _selectedIndex,
