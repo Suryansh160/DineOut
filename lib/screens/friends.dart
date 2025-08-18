@@ -5,78 +5,83 @@ class friendsPage extends StatefulWidget {
   const friendsPage({super.key});
 
   @override
-  State<friendsPage> createState() => _friendsPageState();
+  State<friendsPage> createState() => _friendspageState();
 }
 
-class _friendsPageState extends State<friendsPage> {
+class _friendspageState extends State<friendsPage> {
   final CardSwiperController controller = CardSwiperController();
 
-  // Friend data
-  final List<Map<String, dynamic>> friends = [
+  // Restaurant data
+  final List<Map<String, dynamic>> restaurants = [
     {
-      'name': 'Sarah Johnson',
-      'age': '25',
-      'location': 'Mumbai, India',
+      'name': 'Spice Garden',
+      'cuisine': 'Indian',
+      'location': 'Connaught Place, Delhi',
       'distance': '2.3 km',
-      'bio':
-          'Food lover, adventure seeker, and coffee enthusiast. Always looking for new restaurants to try!',
-      'interests': ['Italian Food', 'Photography', 'Travel'],
+      'description':
+          'Authentic North Indian cuisine with a modern twist. Famous for their butter chicken and tandoori specialties.',
+      'specialties': ['Butter Chicken', 'Tandoori', 'Naan'],
       'imageUrl':
-          'https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
-      'mutualFriends': '12',
-      'isOnline': true,
+          'https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
+      'rating': '4.5',
+      'isOpen': true,
+      'priceRange': '₹₹',
     },
     {
-      'name': 'Alex Chen',
-      'age': '28',
-      'location': 'Delhi, India',
+      'name': 'Ocean Breeze',
+      'cuisine': 'Seafood',
+      'location': 'Marine Drive, Mumbai',
       'distance': '5.7 km',
-      'bio':
-          'Tech enthusiast and foodie. Love exploring street food and fine dining equally.',
-      'interests': ['Street Food', 'Gaming', 'Movies'],
+      'description':
+          'Fresh seafood restaurant with stunning ocean views. Specializes in coastal cuisine and grilled fish.',
+      'specialties': ['Grilled Fish', 'Prawns', 'Crab Curry'],
       'imageUrl':
-          'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
-      'mutualFriends': '8',
-      'isOnline': false,
+          'https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
+      'rating': '4.2',
+      'isOpen': false,
+      'priceRange': '₹₹₹',
     },
     {
-      'name': 'Priya Sharma',
-      'age': '23',
-      'location': 'Bangalore, India',
+      'name': 'Green Bowl',
+      'cuisine': 'Vegetarian',
+      'location': 'Koramangala, Bangalore',
       'distance': '1.2 km',
-      'bio':
-          'Vegetarian food blogger who loves discovering hidden gems and authentic cuisines.',
-      'interests': ['Vegetarian Food', 'Blogging', 'Yoga'],
+      'description':
+          'Farm-to-table vegetarian restaurant serving organic, healthy meals with innovative plant-based dishes.',
+      'specialties': ['Quinoa Bowls', 'Smoothies', 'Vegan Pasta'],
       'imageUrl':
-          'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
-      'mutualFriends': '15',
-      'isOnline': true,
+          'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
+      'rating': '4.7',
+      'isOpen': true,
+      'priceRange': '₹₹',
     },
     {
-      'name': 'Mike Rodriguez',
-      'age': '30',
-      'location': 'Chennai, India',
+      'name': 'Fusion Kitchen',
+      'cuisine': 'Continental',
+      'location': 'T. Nagar, Chennai',
       'distance': '3.8 km',
-      'bio':
-          'Chef and restaurant owner. Passionate about fusion cuisine and creating unique dining experiences.',
-      'interests': ['Cooking', 'Wine', 'Music'],
+      'description':
+          'Contemporary restaurant offering fusion cuisine with Mediterranean and Asian influences. Chef-owned establishment.',
+      'specialties': ['Pasta', 'Sushi', 'Steaks'],
       'imageUrl':
-          'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
-      'mutualFriends': '6',
-      'isOnline': true,
+          'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
+      'rating': '4.3',
+      'isOpen': true,
+      'priceRange': '₹₹₹',
     },
     {
-      'name': 'Emily Davis',
-      'age': '26',
-      'location': 'Hyderabad, India',
+      'name': 'Sweet Dreams Cafe',
+      'cuisine': 'Desserts & Coffee',
+      'location': 'Banjara Hills, Hyderabad',
       'distance': '7.1 km',
-      'bio':
-          'Dessert specialist and baking enthusiast. Always up for trying new cafes and sweet treats!',
-      'interests': ['Baking', 'Desserts', 'Art'],
+      'description':
+          'Cozy cafe specializing in artisanal desserts and specialty coffee. Perfect for sweet cravings and casual meetings.',
+      'specialties': ['Tiramisu', 'Cheesecake', 'Cappuccino'],
       'imageUrl':
-          'https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
-      'mutualFriends': '10',
-      'isOnline': false,
+          'https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60',
+      'rating': '4.6',
+      'isOpen': false,
+      'priceRange': '₹₹',
     },
   ];
 
@@ -85,7 +90,7 @@ class _friendsPageState extends State<friendsPage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          "Friends",
+          "Restaurants",
           style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
         ),
         actions: [
@@ -100,7 +105,7 @@ class _friendsPageState extends State<friendsPage> {
             Padding(
               padding: const EdgeInsets.all(16.0),
               child: Text(
-                'Swipe right to connect, left to pass',
+                'Swipe right to save, left to skip',
                 style: TextStyle(
                   fontSize: 14,
                   color: Colors.grey[600],
@@ -113,7 +118,7 @@ class _friendsPageState extends State<friendsPage> {
               child: CardSwiper(
                 controller: controller,
                 cardBuilder: cardBuilder,
-                cardsCount: friends.length,
+                cardsCount: restaurants.length,
                 onSwipe: _onSwipe,
                 onUndo: _onUndo,
                 numberOfCardsDisplayed: 3,
@@ -130,7 +135,7 @@ class _friendsPageState extends State<friendsPage> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  // Pass button
+                  // Skip button
                   FloatingActionButton(
                     onPressed: () {
                       controller.swipe(CardSwiperDirection.left);
@@ -150,7 +155,7 @@ class _friendsPageState extends State<friendsPage> {
                       size: 28,
                     ),
                   ),
-                  // Connect button
+                  // Save button
                   FloatingActionButton(
                     onPressed: () {
                       controller.swipe(CardSwiperDirection.right);
@@ -177,7 +182,7 @@ class _friendsPageState extends State<friendsPage> {
     int horizontalThresholdPercentage,
     int verticalThresholdPercentage,
   ) {
-    final friend = friends[index];
+    final restaurant = restaurants[index];
 
     return Card(
       elevation: 8,
@@ -194,7 +199,7 @@ class _friendsPageState extends State<friendsPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Profile image section
+            // Restaurant image section
             Expanded(
               flex: 3,
               child: Stack(
@@ -207,13 +212,13 @@ class _friendsPageState extends State<friendsPage> {
                         topRight: Radius.circular(20),
                       ),
                       image: DecorationImage(
-                        image: NetworkImage(friend['imageUrl']),
+                        image: NetworkImage(restaurant['imageUrl']),
                         fit: BoxFit.cover,
                       ),
                     ),
                   ),
-                  // Online status indicator
-                  if (friend['isOnline'])
+                  // Open status indicator
+                  if (restaurant['isOpen'])
                     Positioned(
                       top: 16,
                       right: 16,
@@ -232,7 +237,7 @@ class _friendsPageState extends State<friendsPage> {
                             Icon(Icons.circle, color: Colors.white, size: 8),
                             SizedBox(width: 4),
                             Text(
-                              'Online',
+                              'Open',
                               style: TextStyle(
                                 color: Colors.white,
                                 fontSize: 12,
@@ -266,7 +271,37 @@ class _friendsPageState extends State<friendsPage> {
                           ),
                           const SizedBox(width: 4),
                           Text(
-                            friend['distance'],
+                            restaurant['distance'],
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontSize: 12,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  // Rating indicator
+                  Positioned(
+                    top: 16,
+                    left: 16,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 4,
+                      ),
+                      decoration: BoxDecoration(
+                        color: Colors.orange,
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(Icons.star, color: Colors.white, size: 12),
+                          const SizedBox(width: 4),
+                          Text(
+                            restaurant['rating'],
                             style: const TextStyle(
                               color: Colors.white,
                               fontSize: 12,
@@ -280,7 +315,7 @@ class _friendsPageState extends State<friendsPage> {
                 ],
               ),
             ),
-            // Profile information section
+            // Restaurant information section
             Expanded(
               flex: 2,
               child: Padding(
@@ -288,19 +323,19 @@ class _friendsPageState extends State<friendsPage> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    // Name and age
+                    // Name and cuisine
                     Row(
                       children: [
                         Expanded(
                           child: Text(
-                            '${friend['name']}, ${friend['age']}',
+                            '${restaurant['name']}',
                             style: const TextStyle(
                               fontSize: 24,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
                         ),
-                        // Mutual friends
+                        // Price range
                         Container(
                           padding: const EdgeInsets.symmetric(
                             horizontal: 8,
@@ -316,15 +351,25 @@ class _friendsPageState extends State<friendsPage> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Text(
-                            '${friend['mutualFriends']} mutual',
-                            style: TextStyle(
-                              color: const Color.fromARGB(255, 218, 0, 73),
+                            restaurant['priceRange'],
+                            style: const TextStyle(
+                              color: Color.fromARGB(255, 218, 0, 73),
                               fontSize: 12,
                               fontWeight: FontWeight.w600,
                             ),
                           ),
                         ),
                       ],
+                    ),
+                    const SizedBox(height: 4),
+                    // Cuisine type
+                    Text(
+                      restaurant['cuisine'],
+                      style: TextStyle(
+                        fontSize: 16,
+                        color: Colors.grey[700],
+                        fontWeight: FontWeight.w500,
+                      ),
                     ),
                     const SizedBox(height: 8),
                     // Location
@@ -336,20 +381,22 @@ class _friendsPageState extends State<friendsPage> {
                           size: 16,
                         ),
                         const SizedBox(width: 4),
-                        Text(
-                          friend['location'],
-                          style: TextStyle(
-                            fontSize: 14,
-                            color: Colors.grey[600],
+                        Expanded(
+                          child: Text(
+                            restaurant['location'],
+                            style: TextStyle(
+                              fontSize: 14,
+                              color: Colors.grey[600],
+                            ),
                           ),
                         ),
                       ],
                     ),
                     const SizedBox(height: 12),
-                    // Bio
+                    // Description
                     Expanded(
                       child: Text(
-                        friend['bio'],
+                        restaurant['description'],
                         style: const TextStyle(
                           fontSize: 14,
                           height: 1.4,
@@ -360,12 +407,12 @@ class _friendsPageState extends State<friendsPage> {
                       ),
                     ),
                     const SizedBox(height: 12),
-                    // Interests
+                    // Specialties
                     Wrap(
                       spacing: 6,
                       runSpacing: 6,
                       children:
-                          friend['interests'].take(3).map<Widget>((interest) {
+                          restaurant['specialties'].take(3).map<Widget>((specialty) {
                             return Container(
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 10,
@@ -377,7 +424,7 @@ class _friendsPageState extends State<friendsPage> {
                                 border: Border.all(color: Colors.blue[200]!),
                               ),
                               child: Text(
-                                interest,
+                                specialty,
                                 style: TextStyle(
                                   fontSize: 12,
                                   color: Colors.blue[700],
@@ -402,14 +449,14 @@ class _friendsPageState extends State<friendsPage> {
     int? currentIndex,
     CardSwiperDirection direction,
   ) {
-    final friend = friends[previousIndex];
+    final restaurant = restaurants[previousIndex];
 
     if (direction == CardSwiperDirection.right) {
-      // Connected
-      print('Connected with ${friend['name']}');
+      // Saved restaurant
+      print('Saved ${restaurant['name']}');
     } else if (direction == CardSwiperDirection.left) {
-      // Passed
-      print('Passed ${friend['name']}');
+      // Skipped restaurant
+      print('Skipped ${restaurant['name']}');
     }
 
     return true;

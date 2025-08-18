@@ -7,13 +7,13 @@ class ProfilePage extends StatefulWidget {
 
 class _ProfilePageState extends State<ProfilePage> {
   final TextEditingController _nameController = TextEditingController(
-    text: 'John Doe',
+    text: 'Suryansh Gupta',
   );
   final TextEditingController _emailController = TextEditingController(
-    text: 'john@example.com',
+    text: 'suryansh@gmail.com',
   );
   final TextEditingController _locationController = TextEditingController(
-    text: 'New York, NY',
+    text: 'IIT Ghaziabad',
   );
 
   @override
@@ -24,9 +24,8 @@ class _ProfilePageState extends State<ProfilePage> {
     super.dispose();
   }
 
-  // Generate avatar letter from first character of name
   String getAvatarLetter(String name) {
-    return name.isNotEmpty ? name[0].toUpperCase() : 'U';
+    return name.isNotEmpty ? name[0].toUpperCase() : 'S';
   }
 
   // Single color for avatar

@@ -71,7 +71,7 @@ class _RestaurantsPageState extends State<RestaurantsPage> {
       'imageUrl':
           'https://www.sodhatravel.com/hs-fs/hubfs/Thali.jpg?width=900&name=Thali.jpg',
       'about':
-          'Authentic Thai flavors with traditional recipes. Specializes in spicy curries, pad thai, and fresh seafood. Beautiful Thai-inspired ambiance with friendly service.',
+          'Authentic Thai flavors with traditional recipes. Specializes in spicy curries, pad thai, and fresh seafood. Beautiful Thai-inspired ambiance .',
       'rating': '4.3',
       'priceRange': '₹₹₹',
     },
@@ -102,7 +102,7 @@ class _RestaurantsPageState extends State<RestaurantsPage> {
       'imageUrl':
           'https://media-cdn.tripadvisor.com/media/photo-s/03/04/09/1f/rajdhani-thali.jpg',
       'about':
-          'Traditional Rajasthani cuisine served in authentic thali style. Experience royal flavors with dal bati churma, ker sangri, and other regional specialties in regal ambiance.',
+          'Traditional Rajasthani cuisine served in authentic thali style. Experience royal flavors with dal bati churma, ker sangri, and other regional specialties ambiance.',
       'rating': '4.4',
       'priceRange': '₹₹',
     },
@@ -113,8 +113,8 @@ class _RestaurantsPageState extends State<RestaurantsPage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          "Restaurants",
-          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+          "DineOut",
+          style: TextStyle(fontSize: 24, fontWeight: FontWeight.w500),
         ),
         actions: [
           IconButton(onPressed: () {}, icon: const Icon(Icons.refresh)),
